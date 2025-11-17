@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT Prompt Cheatsheet</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* This container prevents the layout from jumping */
+        .page-content-container {
+            /* Set a flexible min-height instead of a fixed one */
+            min-height: 0;
+        }
+
+        /* Hide scrollbars for the page container */
+        .hide-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none; /* Chrome, Safari, and Opera */
+        }
+    </style>
+</head>
+<body class="bg-slate-100 dark:bg-slate-900 flex items-center justify-center min-h-screen p-0 sm:p-4">
+
+    <!-- Book Container -->
+    <!-- 
+      - On mobile (default): full width, full height, no rounding, no shadow
+      - On small screens (sm) and up: reset to card layout
+    -->
+    <div class="w-full max-w-2xl bg-white dark:bg-slate-800 rounded-none sm:rounded-2xl shadow-none sm:shadow-2xl overflow-hidden flex flex-col h-screen sm:h-auto sm:max-h-[95vh]">
+        
+        <!-- Header -->
+        <header class="p-4 sm:p-6 border-b border-slate-200 dark:border-slate-700">
+            <!-- Responsive text sizes -->
+            <h1 class="text-xl sm:text-2xl font-bold text-center text-slate-900 dark:text-white">
+                ChatGPT Prompt Cheatsheet
+            </h1>
+            <p class="text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
+                A digital guide to structured outputs.
+            </p>
+        </header>
+        
+        <!-- Page Display Area -->
+        <div class="page-content-container flex-grow overflow-hidden">
+            <!-- This container will slide horizontally -->
+            <div id="pageContainer" class="flex transition-transform duration-500 ease-in-out h-full">
+                
+                <!-- === PAGE 1: Content & Script Writing === -->
+                <!-- Responsive padding -->
+                <div class="page w-full flex-shrink-0 p-4 sm:p-6 md:p-8 overflow-y-auto hide-scrollbar">
+                    <!-- Responsive text size -->
+                    <h2 class="text-lg sm:text-xl font-semibold text-blue-600 dark:text-blue-400 mb-4">Content & Script Writing</h2>
+                    <div class="space-y-4">
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">scriptX:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Full YouTube script with hook, buildup & CTA (default: Hindi-English mix).</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">pro30:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">30-second script for reels, shorts, or quick ads.</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">hook5:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">5 punchy opening lines for videos or scripts.</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">titleGen:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">7+ engaging titles for any topic (video/blog etc).</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">splitScene:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Breaks a script into 3-5 logical scenes.</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">factReel:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Short surprising fact + twist ending (perfect for shorts).</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">storyPop:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Turns a situation into a mini dramatic story.</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">goldline:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Generates one bold, emotional or viral one-liner.</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">captionBlast:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">10 catchy social media captions.</p>
+                        </div>
+                        <!-- Item -->
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">quoteMint:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Inspirational quote-style lines (original).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- === PAGE 2: Learning & Professional === -->
+                <div class="page w-full flex-shrink-0 p-4 sm:p-6 md:p-8 overflow-y-auto hide-scrollbar">
+                    <h2 class="text-lg sm:text-xl font-semibold text-blue-600 dark:text-blue-400 mb-4">Learning, Research & Summary</h2>
+                    <div class="space-y-4 mb-8">
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">snap15:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Summarizes any topic in 15 seconds (short & crisp).</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">deepDive:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">In-depth explanation of a topic (with structure + stats).</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">elite10:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Top 10 list with high-quality, detailed points.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">fast5:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Quick 5-point breakdown of a concept.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">comparex:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Side-by-side comparison of two things.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">insight20:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">20-word deep insight on the topic.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">quizGen:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Generates a 5-question quiz for learning/testing.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">flashPack:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Creates flashcards for study.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">pptFrame:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Slide-wise outline for PowerPoint presentation.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="text-lg sm:text-xl font-semibold text-blue-600 dark:text-blue-400 mb-4">Professional & Business</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">resumeBoost:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Improves resume bullet points (based on your input).</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">jdX:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Generates job descriptions for any role.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">mailCraft:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Writes a professional email based on your goal.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">bioCraft:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Builds your personal/professional bio.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">brandDNA:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Outlines brand mission, voice, audience, tagline.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">sloganForge:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Suggests catchy slogans or taglines.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- === PAGE 3: Marketing & Visual === -->
+                <div class="page w-full flex-shrink-0 p-4 sm:p-6 md:p-8 overflow-y-auto hide-scrollbar">
+                    <h2 class="text-lg sm:text-xl font-semibold text-blue-600 dark:text-blue-400 mb-4">Marketing, Strategy & Ideas</h2>
+                    <div class="space-y-4 mb-8">
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">burst:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Gives 5-10 creative ideas fast.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">viralTag:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Suggests trending or catchy hashtags.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">planIt:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Makes a step-by-step strategy/plan.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">todoX:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Breaks tasks into a detailed to-do list.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">calendarSnap:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Makes a day-wise or week-wise content calendar.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">brandPitch:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">3-line pitch for your product or channel.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="text-lg sm:text-xl font-semibold text-blue-600 dark:text-blue-400 mb-4">Visual / Design-Oriented</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">logoBrain:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Logo name + concept ideas.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">colorMood:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Gives color palette & mood board ideas.</p>
+                        </div>
+                        <div>
+                            <code class="text-sm font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-2 py-1 rounded">adFrame:</code>
+                            <p class="text-slate-600 dark:text-slate-400 mt-1">Makes a short ad script (headline + CTA).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- === PAGE 4: Example Prompts === -->
+                <div class="page w-full flex-shrink-0 p-4 sm:p-6 md:p-8 overflow-y-auto hide-scrollbar">
+                    <h2 class="text-lg sm:text-xl font-semibold text-blue-600 dark:text-blue-400 mb-4">Example Prompts</h2>
+                    <div class="space-y-4">
+                        <!-- Example -->
+                        <div class="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                            <p class="text-slate-800 dark:text-slate-200"><code class="font-semibold">elite10:</code> Most mind-blowing ancient discoveries ever made.</p>
+                        </div>
+                        <!-- Example -->
+                        <div class="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                            <p class="text-slate-800 dark:text-slate-200"><code class="font-semibold">scriptX:</code> A man enters a cave and finds a mysterious glowing orb.</p>
+                        </div>
+                        <!-- Example -->
+                        <div class="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                            <p class="text-slate-800 dark:text-slate-200"><code class="font-semibold">factReel:</code> There's a lake in India where birds mysteriously die every year.</p>
+                        </div>
+                        <!-- Example -->
+                        <div class="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                            <p class="text-slate-800 dark:text-slate-200"><code class="font-semibold">burst:</code> Give 10 reel ideas on space facts.</p>
+                        </div>
+                        <!-- Example -->
+                        <div class="bg-slate-50 dark:bg-slate-700 p-4 rounded-lg">
+                            <p class="text-slate-800 dark:text-slate-200"><code class="font-semibold">pptFrame:</code> Plastic pollution in India (7 slides max).</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Navigation Footer -->
+        <footer class="flex items-center justify-between p-3 sm:p-4 bg-slate-50 dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700">
+            <button id="prevBtn" class="px-3 py-2 sm:px-4 sm:py-2 bg-slate-200 dark:bg-slate-600 text-slate-700 dark:text-slate-300 font-semibold rounded-lg shadow-sm hover:bg-slate-300 dark:hover:bg-slate-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors">
+                Previous
+            </button>
+            <span id="pageIndicator" class="text-sm font-medium text-slate-500 dark:text-slate-400">
+                Page 1 of 4
+            </span>
+            <button id="nextBtn" class="px-3 py-2 sm:px-4 sm:py-2 bg-blue-600 text-white font-semibold rounded-lg shadow-sm hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors">
+                Next
+            </button>
+        </footer>
+    </div>
+
+    <script>
+        // JavaScript for page navigation
+        document.addEventListener('DOMContentLoaded', () => {
+            const pageContainer = document.getElementById('pageContainer');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const pageIndicator = document.getElementById('pageIndicator');
+            
+            // Get all elements with the 'page' class
+            const pages = document.querySelectorAll('.page');
+            const totalPages = pages.length;
+            let currentPage = 0;
+
+            function updateBookState() {
+                // Slide the container
+                pageContainer.style.transform = `translateX(-${currentPage * 100}%)`;
+                
+                // Update page indicator
+                pageIndicator.textContent = `Page ${currentPage + 1} of ${totalPages}`;
+                
+                // Enable/disable buttons
+                prevBtn.disabled = currentPage === 0;
+                nextBtn.disabled = currentPage === totalPages - 1;
+            }
+
+            // Event Listeners
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 0) {
+                    currentPage--;
+                    updateBookState();
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentPage < totalPages - 1) {
+                    currentPage++;
+                    updateBookState();
+                }
+            });
+
+            // Initial state setup
+            updateBookState();
+        });
+    </script>
+
+</body>
+</html>
